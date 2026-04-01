@@ -7,7 +7,7 @@ export function CTASection() {
     <section className="relative py-20">
       {/* Gradient background */}
       <div className="absolute inset-0 bg-gradient-to-t from-primary/10 via-primary/5 to-transparent" />
-      
+
       <div className="container relative mx-auto px-4 text-center">
         <h3 className="text-3xl font-bold text-foreground md:text-4xl">
           Join The Camp Now!
@@ -15,11 +15,11 @@ export function CTASection() {
         <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
           Be equipped, empowered, and sent out to fulfill the Great Commission.
         </p>
-        <Button 
+        <Button
           size="lg"
           className="mt-8 bg-primary px-8 py-6 text-lg font-semibold text-primary-foreground hover:bg-primary/90"
         >
-          Join Now!
+          Register now!
         </Button>
       </div>
     </section>
