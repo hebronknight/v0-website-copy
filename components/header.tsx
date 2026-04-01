@@ -7,7 +7,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-sm">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <h1 className="text-lg font-semibold text-foreground">
-          Narrow way mission,india
+          Narrow way mission-india
         </h1>
 
       </div>
