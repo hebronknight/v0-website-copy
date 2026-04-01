@@ -9,11 +9,11 @@ export function Header() {
         <h1 className="text-lg font-semibold text-foreground">
           The Missionary Training Camp
         </h1>
-        <Button 
-          variant="outline" 
+        <Button
+          variant="outline"
           className="border-border text-foreground hover:bg-secondary"
         >
-          Login
+          Register
         </Button>
       </div>
     </header>
