@@ -25,7 +25,7 @@ export function HeroSection() {
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           <InfoBadge icon={<Calendar className="h-4 w-4" />} text="Every Saturday" />
           <InfoBadge icon={<Clock className="h-4 w-4" />} text="9 AM TO 12 PM (IST)" />
-          <InfoBadge icon={<Timer className="h-4 w-4" />} text="3 hours" />
+          <InfoBadge icon={<Timer className="h-4 w-4" />} text="3.5 hours" />
           <InfoBadge icon={<Globe className="h-4 w-4" />} text="Online" />
           <InfoBadge icon={<Languages className="h-4 w-4" />} text="Telugu" />
         </div>
