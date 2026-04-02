@@ -1,7 +1,6 @@
 "use client"
 
-import { Button } from "@/components/ui/button"
-import { Calendar, Clock, Globe, Languages, Timer } from "lucide-react"
+import { Calendar, Clock, Globe, Timer } from "lucide-react"
 
 export function HeroSection() {
   return (
@@ -29,17 +28,6 @@ export function HeroSection() {
           <InfoBadge icon={<Globe className="h-4 w-4" />} text="Online" />
 
         </div>
-
-        {/* CTA Button */}
-        <Button
-          size="lg"
-          className="mt-10 bg-primary px-8 py-6 text-lg font-semibold text-primary-foreground hover:bg-primary/90"
-          asChild
-        >
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSc21BOIGr8J112sV-j6PNrTTkBYja6oITFfkR9f-po85tNtnA/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">
-            Register now!
-          </a>
-        </Button>
 
         {/* Torch bearers image */}
         <div className="mt-16 mx-auto max-w-4xl overflow-hidden rounded-xl border border-border shadow-2xl shadow-primary/10">
