@@ -9,6 +9,14 @@ export function CTASection() {
       <div className="absolute inset-0 bg-gradient-to-t from-primary/10 via-primary/5 to-transparent" />
 
       <div className="container relative mx-auto px-4 text-center">
+        {/* Narrow Way Mission Logo */}
+        <div className="mx-auto mb-8 max-w-xs overflow-hidden rounded-lg">
+          <img
+            src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_20260402_155842-KxICwrDU5LzuNTdLMzRZpuRxeaZr3o.png"
+            alt="Narrow Way Mission Logo"
+            className="w-full h-auto object-cover"
+          />
+        </div>
         <h3 className="text-3xl font-bold text-foreground md:text-4xl">
           Join The Camp Now!
         </h3>

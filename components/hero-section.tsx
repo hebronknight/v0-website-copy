@@ -40,6 +40,15 @@ export function HeroSection() {
             Register now!
           </a>
         </Button>
+
+        {/* Torch bearers image */}
+        <div className="mt-16 mx-auto max-w-4xl overflow-hidden rounded-xl border border-border shadow-2xl shadow-primary/10">
+          <img
+            src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_20260402_155758-Mla6OK5QHE6PL26vfcu5aS5gnEkMRy.png"
+            alt="Missionaries holding torches, ready to spread the gospel"
+            className="w-full h-auto object-cover"
+          />
+        </div>
       </div>
     </section>
   )
