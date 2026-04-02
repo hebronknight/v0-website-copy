@@ -18,8 +18,11 @@ export function CTASection() {
         <Button
           size="lg"
           className="mt-8 bg-primary px-8 py-6 text-lg font-semibold text-primary-foreground hover:bg-primary/90"
+          asChild
         >
-          Register now!
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSc21BOIGr8J112sV-j6PNrTTkBYja6oITFfkR9f-po85tNtnA/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">
+            Register now!
+          </a>
         </Button>
       </div>
     </section>
