@@ -21,7 +21,7 @@ export function CTASection() {
           Join The Camp Now!
         </h3>
         <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-          Pray,Prepare and Proclaim
+          Pray, Prepare and Proclaim
         </p>
         <Button
           size="lg"
