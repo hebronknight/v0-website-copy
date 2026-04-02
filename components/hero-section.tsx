@@ -14,11 +14,11 @@ export function HeroSection() {
           Summer Mission School(online)
         </h3>
 
-        <p className="mx-auto mt-6 max-w-3xl text-base text-muted-foreground md:text-lg leading-relaxed">
-          The missionary training camp prepares believers to share God&apos;s message with
-          people from different cultures. Participants study the Bible, strengthen their prayer
-          life, and learn to serve with love and wisdom. The goal is to equip them spiritually and fullfil the great commission.
-
+        <p className="mx-auto mt-6 max-w-3xl text-base text-muted-foreground md:text-lg leading-relaxed italic">
+          &quot;ఈ రాజ్యసువార్త సకల జనములకు సాక్ష్యార్థమై లోకమంతట ప్రకటింపబడును; అప్పుడు అంతము వచ్చును.&quot;
+        </p>
+        <p className="mx-auto mt-2 text-sm text-primary font-medium">
+          - మత్తయి 24:14
         </p>
 
         {/* Info badges */}
