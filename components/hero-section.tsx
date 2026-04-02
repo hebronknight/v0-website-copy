@@ -11,7 +11,7 @@ export function HeroSection() {
 
       <div className="container relative mx-auto px-4 text-center">
         <h3 className="mx-auto max-w-4xl text-4xl font-bold leading-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-          Summer Mission School(online)
+          Summer Mission School (online)
         </h3>
 
         <p className="mx-auto mt-6 max-w-3xl text-base text-muted-foreground md:text-lg leading-relaxed italic">
@@ -27,7 +27,7 @@ export function HeroSection() {
           <InfoBadge icon={<Clock className="h-4 w-4" />} text="10 AM TO 2 PM (IST)" />
           <InfoBadge icon={<Timer className="h-4 w-4" />} text="4 hours" />
           <InfoBadge icon={<Globe className="h-4 w-4" />} text="Online" />
-          <InfoBadge icon={<Languages className="h-4 w-4" />} text="Telugu" />
+
         </div>
 
         {/* CTA Button */}
