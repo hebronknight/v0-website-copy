@@ -13,7 +13,7 @@ export function CTASection() {
           Join The Camp Now!
         </h3>
         <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-          Be equipped, empowered, and sent out to fulfill the Great Commission.
+          Pray,Prepare and Proclaim
         </p>
         <Button
           size="lg"

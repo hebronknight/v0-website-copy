@@ -10,15 +10,15 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-transparent" />
 
       <div className="container relative mx-auto px-4 text-center">
-        <h2 className="mx-auto max-w-4xl text-4xl font-bold leading-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-          The 7 days (once in a week)Missionary training camp.
-        </h2>
+        <h3 className="mx-auto max-w-4xl text-4xl font-bold leading-tight text-foreground md:text-5xl lg:text-6xl text-balance">
+          Summer Mission School(online)
+        </h3>
 
         <p className="mx-auto mt-6 max-w-3xl text-base text-muted-foreground md:text-lg leading-relaxed">
           The missionary training camp prepares believers to share God&apos;s message with
           people from different cultures. Participants study the Bible, strengthen their prayer
-          life, and learn to serve with love and wisdom. The goal is to equip them to spread
-          faith, hope, and God&apos;s love wherever they go.
+          life, and learn to serve with love and wisdom. The goal is to equip them spiritually and fullfil the great commission.
+
         </p>
 
         {/* Info badges */}
