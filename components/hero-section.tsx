@@ -15,10 +15,10 @@ export function HeroSection() {
         </h3>
 
         <p className="mx-auto mt-6 max-w-3xl text-base text-muted-foreground md:text-lg leading-relaxed italic">
-          &quot;ఈ రాజ్యసువార్త సకల జనములకు సాక్ష్యార్థమై లోకమంతట ప్రకటింపబడును; అప్పుడు అంతము వచ్చును.&quot;
+          &quot;And this gospel of the kingdom will be preached in the whole world as a testimony to all nations, and then the end will come."&quot;
         </p>
         <p className="mx-auto mt-2 text-sm text-primary font-medium">
-          - మత్తయి 24:14
+          - Matthew 24:14
         </p>
 
         {/* Info badges */}
